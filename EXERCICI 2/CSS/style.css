@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body {
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header {
+    text-align: center;
+  
+}
+
+.logo{
+    width: 300px;
+
+}
+
+h2{
+    color: red;
+}
+h3{
+    color: red;
+    border: 1px ;
+    
+}
+
+
+
+
+.tabla1,
+.tabla2{
+    width: 500px;
+    background-color: lightgray;
+    
+
+}
+
+.diferente{
+    background-color: white;
+}
+
+th {
+    text-align: left;
+}
+
+.QR {
+    float: left;
+    margin-right: 30px;
+}
+
+.tabla3{
+ 
+}   
+
+/* filas */
+.centrado{
+    text-align: center;
+}
+
+.rojo {
+    color: red;
+    font-weight: bolder;
+    font-size: 20px;
+}
+
+.t3-col1 {
+    width: 80px;
+}
+
+.t3-col2 {
+    width: 180px;
+}
+
+.t3-col3 {
+    width: 80px;
+}
+
+.span1{
+ display: block;
+
+}
+
+.tr1{
+    text-align: right;
+}
+
+.tr2{
+    text-align: right;
+}
+
+.td1{
+    text-align: right;
+}
+
+.td2{
+    text-align: right;
+}
+
+.tabla4{
+    margin-left: 400px;
+
+}
